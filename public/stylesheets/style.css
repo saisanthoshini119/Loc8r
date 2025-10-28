@@ -1,9 +1,16 @@
 body {
   padding: 50px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
-  background-color: #00d9ff;
 }
 
 a {
   color: #00B7FF;
+}
+h1{
+  color: black;
+}
+body {
+  background-color: aqua;
+  padding: 50px;
+  font-family: cursive;
 }
